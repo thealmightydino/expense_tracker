@@ -6,5 +6,13 @@
     "merchant": "NTUC",
     "date": "2026-07-26",
     "loggedAt": "2026-07-26T09:10:57.942Z"
+  },
+  {
+    "amount": 10,
+    "currency": "USD",
+    "category": "Food",
+    "merchant": null,
+    "date": "2026-07-26",
+    "loggedAt": "2026-07-26T09:39:50.904Z"
   }
 ]
