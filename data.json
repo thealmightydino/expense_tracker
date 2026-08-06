@@ -22,5 +22,13 @@
     "merchant": null,
     "date": "2026-07-26",
     "loggedAt": "2026-07-26T09:42:02.673Z"
+  },
+  {
+    "amount": 50,
+    "currency": "USD",
+    "category": "Food",
+    "merchant": null,
+    "date": "2026-08-06",
+    "loggedAt": "2026-08-06T13:06:52.825Z"
   }
 ]
